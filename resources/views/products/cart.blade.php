@@ -54,7 +54,7 @@
                         <span>Total:</span>
                         <span id="total">$0.00</span>
                     </div>
-                    <button class="btn-checkout">Proceed to Checkout</button>
+                    <a href="{{ route('products.checkout') }}" class="btn-checkout" style="display: inline-block; width: 100%; text-align: center; text-decoration: none;">Proceed to Checkout</a>
                     <a href="{{ route('products.index') }}" class="btn-continue-shopping">Continue Shopping</a>
                 </div>
             </div>

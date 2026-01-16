@@ -9,6 +9,8 @@ Route::get('/', [ProductController::class, 'index'])->name('products.index');
 Route::get('/products', [ProductController::class, 'index'])->name('products.index');
 Route::get('/products/{product}', [ProductController::class, 'show'])->name('products.show');
 Route::get('/cart', [ProductController::class, 'cart'])->name('products.cart');
+Route::get('/checkout', [ProductController::class, 'checkout'])->name('products.checkout');
+Route::post('/checkout', [ProductController::class, 'processCheckout'])->name('products.processCheckout');
 Route::get('/wishlist', [ProductController::class, 'wishlist'])->name('products.wishlist');
 
 // Authentication Routes

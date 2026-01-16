@@ -263,4 +263,46 @@ class ProductController extends Controller
 
         return response()->json($wishlistItems);
     }
+
+    /**
+     * Display the checkout page
+     */
+    public function checkout()
+    {
+        return view('products.checkout');
+    }
+
+    /**
+     * Process checkout
+     */
+    public function processCheckout(Request $request)
+    {
+        // Validate the request
+        $validated = $request->validate([
+            'first_name' => 'required|string|max:255',
+            'last_name' => 'required|string|max:255',
+            'email' => 'required|email|max:255',
+            'phone' => 'required|string|max:20',
+            'address' => 'required|string|max:255',
+            'city' => 'required|string|max:100',
+            'state' => 'required|string|max:100',
+            'zip' => 'required|string|max:20',
+            'country' => 'required|string|max:100',
+            'card_name' => 'required|string|max:255',
+            'card_number' => 'required|string|max:20',
+            'card_expiry' => 'required|string|max:5',
+            'card_cvv' => 'required|string|max:4',
+        ]);
+
+        // Here you would typically:
+        // 1. Process payment with a payment gateway
+        // 2. Create an order in the database
+        // 3. Clear the cart
+        // 4. Send confirmation email
+
+        // For now, just return success
+        return redirect()->route('products.index')
+                       ->with('success', 'Order placed successfully! Thank you for your purchase.');
+    }
 }
+
