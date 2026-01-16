@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Tripod legs -->
+    <path d="M 0 -50 L -45 55" stroke="#333" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 0 -50 L 45 55" stroke="#333" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 0 -50 L 0 55" stroke="#333" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Center post -->
+    <rect x="-3" y="-55" width="6" height="15" fill="#555" rx="1"/>
+    <!-- Ball mount head -->
+    <circle cx="0" cy="-50" r="10" fill="#666" stroke="#444" stroke-width="1"/>
+    <!-- Mount socket -->
+    <rect x="-6" y="-45" width="12" height="8" fill="#888" rx="1"/>
+    <!-- Feet pads -->
+    <circle cx="-45" cy="55" r="6" fill="#999"/>
+    <circle cx="45" cy="55" r="6" fill="#999"/>
+    <circle cx="0" cy="55" r="6" fill="#999"/>
+  </g>
+</svg>

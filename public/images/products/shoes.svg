@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Shoe sole -->
+    <ellipse cx="0" cy="40" rx="45" ry="15" fill="#333"/>
+    <!-- Shoe body -->
+    <path d="M -40 30 Q -50 10 -45 -20 Q -35 -45 0 -50 Q 35 -45 45 -20 Q 50 10 40 30" fill="#ff6b6b"/>
+    <!-- Stripe detail -->
+    <path d="M -30 -10 Q 0 -30 30 -10" stroke="#fff" stroke-width="3" fill="none"/>
+    <!-- Laces -->
+    <g stroke="#333" stroke-width="2" fill="none">
+      <path d="M -15 -10 L -15 20"/>
+      <path d="M 0 -15 L 0 20"/>
+      <path d="M 15 -10 L 15 20"/>
+    </g>
+  </g>
+</svg>

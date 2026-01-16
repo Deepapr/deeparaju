@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Battery body -->
+    <rect x="-45" y="-30" width="90" height="60" fill="#333" rx="3"/>
+    <!-- Battery terminal -->
+    <rect x="42" y="-8" width="8" height="16" fill="#ffb300" rx="1"/>
+    <!-- Battery percentage indicator -->
+    <rect x="-40" y="-25" width="75" fill="#4caf50" height="50" opacity="0.7" rx="2"/>
+    <!-- Charging indicator -->
+    <text x="0" y="8" text-anchor="middle" font-size="18" fill="#fff" font-weight="bold">80%</text>
+    <!-- LED light -->
+    <circle cx="38" cy="-15" r="4" fill="#4caf50"/>
+  </g>
+</svg>

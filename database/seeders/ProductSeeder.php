@@ -19,7 +19,7 @@ class ProductSeeder extends Seeder
                 'price' => 79.99,
                 'stock' => 45,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/headphones.svg',
             ],
             [
                 'name' => 'USB-C Fast Charging Cable',
@@ -27,7 +27,7 @@ class ProductSeeder extends Seeder
                 'price' => 12.99,
                 'stock' => 120,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/charging-cable.svg',
             ],
             [
                 'name' => '4K USB Webcam',
@@ -35,7 +35,7 @@ class ProductSeeder extends Seeder
                 'price' => 89.99,
                 'stock' => 32,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/webcam.svg',
             ],
             [
                 'name' => 'Mechanical Gaming Keyboard',
@@ -43,7 +43,7 @@ class ProductSeeder extends Seeder
                 'price' => 129.99,
                 'stock' => 28,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/keyboard.svg',
             ],
             [
                 'name' => 'Ergonomic Mouse Pad',
@@ -51,7 +51,7 @@ class ProductSeeder extends Seeder
                 'price' => 24.99,
                 'stock' => 85,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/mousepad.svg',
             ],
             [
                 'name' => 'Portable SSD 1TB',
@@ -59,7 +59,7 @@ class ProductSeeder extends Seeder
                 'price' => 99.99,
                 'stock' => 38,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/ssd.svg',
             ],
             [
                 'name' => 'Premium Cotton T-Shirt',
@@ -67,7 +67,7 @@ class ProductSeeder extends Seeder
                 'price' => 19.99,
                 'stock' => 150,
                 'category' => 'Clothing',
-                'image' => null,
+                'image' => '/images/products/tshirt.svg',
             ],
             [
                 'name' => 'Denim Jeans',
@@ -75,7 +75,7 @@ class ProductSeeder extends Seeder
                 'price' => 59.99,
                 'stock' => 75,
                 'category' => 'Clothing',
-                'image' => null,
+                'image' => '/images/products/jeans.svg',
             ],
             [
                 'name' => 'Sports Running Shoes',
@@ -83,7 +83,7 @@ class ProductSeeder extends Seeder
                 'price' => 89.99,
                 'stock' => 42,
                 'category' => 'Footwear',
-                'image' => null,
+                'image' => '/images/products/shoes.svg',
             ],
             [
                 'name' => 'Stainless Steel Water Bottle',
@@ -91,7 +91,7 @@ class ProductSeeder extends Seeder
                 'price' => 29.99,
                 'stock' => 95,
                 'category' => 'Home & Kitchen',
-                'image' => null,
+                'image' => '/images/products/water-bottle.svg',
             ],
             [
                 'name' => 'Non-Stick Frying Pan Set',
@@ -99,7 +99,7 @@ class ProductSeeder extends Seeder
                 'price' => 39.99,
                 'stock' => 55,
                 'category' => 'Home & Kitchen',
-                'image' => null,
+                'image' => '/images/products/frying-pan.svg',
             ],
             [
                 'name' => 'LED Desk Lamp',
@@ -107,7 +107,7 @@ class ProductSeeder extends Seeder
                 'price' => 34.99,
                 'stock' => 68,
                 'category' => 'Home & Kitchen',
-                'image' => null,
+                'image' => '/images/products/desk-lamp.svg',
             ],
             [
                 'name' => 'Yoga Mat Premium',
@@ -115,7 +115,7 @@ class ProductSeeder extends Seeder
                 'price' => 44.99,
                 'stock' => 40,
                 'category' => 'Sports & Outdoors',
-                'image' => null,
+                'image' => '/images/products/yoga-mat.svg',
             ],
             [
                 'name' => 'Dumbbells Set 20lbs',
@@ -123,7 +123,7 @@ class ProductSeeder extends Seeder
                 'price' => 54.99,
                 'stock' => 35,
                 'category' => 'Sports & Outdoors',
-                'image' => null,
+                'image' => '/images/products/dumbbells.svg',
             ],
             [
                 'name' => 'Camping Tent 4-Person',
@@ -131,7 +131,7 @@ class ProductSeeder extends Seeder
                 'price' => 119.99,
                 'stock' => 22,
                 'category' => 'Sports & Outdoors',
-                'image' => null,
+                'image' => '/images/products/camping-tent.svg',
             ],
             [
                 'name' => 'Smart Watch Fitness Tracker',
@@ -139,7 +139,7 @@ class ProductSeeder extends Seeder
                 'price' => 149.99,
                 'stock' => 50,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/smartwatch.svg',
             ],
             [
                 'name' => 'Portable Phone Charger 20000mAh',
@@ -147,7 +147,7 @@ class ProductSeeder extends Seeder
                 'price' => 44.99,
                 'stock' => 110,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/power-bank.svg',
             ],
             [
                 'name' => 'Professional Camera Tripod',
@@ -155,7 +155,7 @@ class ProductSeeder extends Seeder
                 'price' => 59.99,
                 'stock' => 33,
                 'category' => 'Electronics',
-                'image' => null,
+                'image' => '/images/products/tripod.svg',
             ],
             [
                 'name' => 'Winter Beanie Hat',
@@ -163,7 +163,7 @@ class ProductSeeder extends Seeder
                 'price' => 14.99,
                 'stock' => 200,
                 'category' => 'Clothing',
-                'image' => null,
+                'image' => '/images/products/beanie.svg',
             ],
             [
                 'name' => 'Leather Wallet',
@@ -171,7 +171,7 @@ class ProductSeeder extends Seeder
                 'price' => 49.99,
                 'stock' => 65,
                 'category' => 'Accessories',
-                'image' => null,
+                'image' => '/images/products/wallet.svg',
             ],
         ];
 

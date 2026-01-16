@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Pan set - left pan -->
+    <ellipse cx="-30" cy="0" rx="35" ry="35" fill="#8b8b8b"/>
+    <ellipse cx="-30" cy="-5" rx="32" ry="30" fill="#a9a9a9"/>
+    <!-- Handle left -->
+    <path d="M -10 20 Q 20 25 30 15" stroke="#333" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <!-- Right pan -->
+    <ellipse cx="30" cy="0" rx="35" ry="35" fill="#8b8b8b"/>
+    <ellipse cx="30" cy="-5" rx="32" ry="30" fill="#a9a9a9"/>
+    <!-- Handle right -->
+    <path d="M 50 20 Q 80 25 90 15" stroke="#333" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <!-- Non-stick coating shine -->
+    <ellipse cx="-30" cy="-10" rx="15" ry="10" fill="#fff" opacity="0.2"/>
+    <ellipse cx="30" cy="-10" rx="15" ry="10" fill="#fff" opacity="0.2"/>
+  </g>
+</svg>

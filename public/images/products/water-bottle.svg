@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Bottle body -->
+    <path d="M -35 -50 L -35 30 Q -35 50 0 55 Q 35 50 35 30 L 35 -50 Z" fill="#c0c0c0" stroke="#999" stroke-width="2"/>
+    <!-- Liquid inside -->
+    <path d="M -32 -40 L -32 20 Q -32 45 0 50 Q 32 45 32 20 L 32 -40 Z" fill="#87ceeb" opacity="0.4"/>
+    <!-- Cap -->
+    <rect x="-30" y="-60" width="60" height="12" fill="#333" rx="2"/>
+    <!-- Lid detail -->
+    <ellipse cx="0" cy="-60" rx="28" ry="6" fill="#555"/>
+    <!-- Water droplet on side -->
+    <path d="M 28 0 Q 32 5 28 10 Q 24 5 28 0" fill="#87ceeb" opacity="0.6"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- SSD body -->
+    <rect x="-45" y="-30" width="90" height="60" fill="#333" rx="3"/>
+    <!-- Top panel -->
+    <rect x="-42" y="-27" width="84" height="25" fill="#555" rx="2"/>
+    <!-- Connector pins -->
+    <g fill="#ff9800">
+      <rect x="-38" y="0" width="3" height="8"/>
+      <rect x="-30" y="0" width="3" height="8"/>
+      <rect x="-22" y="0" width="3" height="8"/>
+      <rect x="-14" y="0" width="3" height="8"/>
+      <rect x="-6" y="0" width="3" height="8"/>
+      <rect x="2" y="0" width="3" height="8"/>
+      <rect x="10" y="0" width="3" height="8"/>
+      <rect x="18" y="0" width="3" height="8"/>
+    </g>
+    <!-- Label area -->
+    <text x="0" y="-10" text-anchor="middle" font-size="12" fill="#999" font-family="Arial">1TB</text>
+  </g>
+</svg>

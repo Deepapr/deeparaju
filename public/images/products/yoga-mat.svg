@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Yoga mat rolled -->
+    <rect x="-50" y="-30" width="100" height="60" fill="#7cb342" rx="5"/>
+    <!-- Mat texture lines -->
+    <g stroke="#6ba031" stroke-width="1" opacity="0.5">
+      <line x1="-45" y1="-20" x2="45" y2="-20"/>
+      <line x1="-45" y1="-10" x2="45" y2="-10"/>
+      <line x1="-45" y1="0" x2="45" y2="0"/>
+      <line x1="-45" y1="10" x2="45" y2="10"/>
+      <line x1="-45" y1="20" x2="45" y2="20"/>
+    </g>
+    <!-- Carrying strap -->
+    <rect x="-8" y="25" width="16" height="35" fill="#d4af37" rx="2"/>
+    <!-- Strap texture -->
+    <line x1="-6" y1="30" x2="6" y2="30" stroke="#b8941e" stroke-width="1"/>
+    <line x1="-6" y1="40" x2="6" y2="40" stroke="#b8941e" stroke-width="1"/>
+    <line x1="-6" y1="50" x2="6" y2="50" stroke="#b8941e" stroke-width="1"/>
+  </g>
+</svg>

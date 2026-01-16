@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f0f0f0"/>
+  <g transform="translate(100, 100)">
+    <!-- Mouse pad -->
+    <rect x="-55" y="-35" width="110" height="70" fill="#333" rx="8"/>
+    <!-- Wrist rest area -->
+    <ellipse cx="0" cy="28" rx="50" ry="20" fill="#555"/>
+    <!-- Stitching detail -->
+    <path d="M -50 -25 Q 0 -30 50 -25" stroke="#999" stroke-width="1" fill="none" stroke-dasharray="3,3"/>
+  </g>
+</svg>

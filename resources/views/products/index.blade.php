@@ -71,7 +71,7 @@
                     <div class="product-card">
                         <div class="product-image">
                             @if($product->image)
-                                <img src="{{ $product->image }}" alt="{{ $product->name }}" style="width: 100%; height: 100%; object-fit: cover;">
+                                <img src="{{ $product->image }}" alt="{{ $product->name }}">
                             @else
                                 📦 {{ $product->name }}
                             @endif
